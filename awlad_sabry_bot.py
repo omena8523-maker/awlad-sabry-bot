@@ -36,7 +36,7 @@ from telegram.ext import (
 # ═══════════════════════════════════════════
 #  إعدادات
 # ═══════════════════════════════════════════
-BOT_TOKEN      = "8655101418:AAGl489cwxLurRpT_0rXYcqBJYwh7aesz_I"
+BOT_TOKEN      = "8655101418:AAGl489cwxLurRpT_0r1546XYcqBJYwh7aesz_I"
 ADMIN_CHAT_ID  = 1773496062
 WHATSAPP_NUM   = "201276169518"
 BRANCH_ADDRESS = "البلينا - شارع كنيسة العذراء مريم"
